@@ -1,0 +1,36 @@
+name: Bug report
+description: Report unexpected behavior in Speed Test Graphite.
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App version and Windows build
+      placeholder: "2.6, Windows 11 x64"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Indicator and display scaling
+        - Speed measurement
+        - Traffic history or attribution
+        - Upload limits
+        - Startup and tray
+        - Language or other
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include connection type, power mode and whether the app was elevated.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and observed results
+      description: Remove personal information. Do not upload traffic.json, options.json or credentials.
+    validations:
+      required: true

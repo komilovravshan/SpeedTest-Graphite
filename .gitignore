@@ -1,0 +1,8 @@
+*
+!*/
+!*.md
+!docs/images/*.png
+!licenses/*.txt
+!checksums/*.txt
+!.github/ISSUE_TEMPLATE/*.yml
+!.gitignore

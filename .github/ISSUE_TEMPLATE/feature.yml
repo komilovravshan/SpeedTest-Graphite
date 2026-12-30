@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest a specific improvement.
+title: "[Request] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Which task is difficult today?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: How should the app behave?
+      description: Mention any impact on readability, battery use or languages.
+    validations:
+      required: true

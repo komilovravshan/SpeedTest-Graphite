@@ -1,0 +1,1 @@
+8dd0a822178f0d5b6b8d7cf556a5ec22b1916c3b633c90230767921dd4ce4c46  SpeedTest-Graphite-2.6-x64.exe
